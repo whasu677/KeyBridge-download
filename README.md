@@ -3,7 +3,7 @@
 맥에서 쓰던 키보드와 마우스를 갤럭시에서도 그대로 쓰는 앱입니다.
 단축키를 누르거나 커서를 화면 끝으로 밀면 둘 다 한 번에 갤럭시로 넘어갑니다.
 
-## [KeyBridge 1.2 받기](https://github.com/whasu677/KeyBridge-download/raw/main/KeyBridge.zip)
+## [KeyBridge 1.2.1 받기](https://github.com/whasu677/KeyBridge-download/raw/main/KeyBridge-1.2.1.zip)
 
 macOS 13 이상인 맥과 갤럭시 휴대폰이 필요합니다.
 
