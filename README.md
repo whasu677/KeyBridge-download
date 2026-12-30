@@ -4,7 +4,7 @@
 단축키를 누르거나 커서를 화면 끝으로 밀면 둘 다 한 번에 갤럭시로 넘어갑니다.
 케이블로 연결하면 갤럭시 화면이나 삼성 DeX를 맥에 창으로 띄울 수도 있습니다.
 
-## [KeyBridge 2.0 받기](https://github.com/whasu677/KeyBridge-download/raw/main/KeyBridge-2.0.zip)
+## [KeyBridge 2.0.1 받기](https://github.com/whasu677/KeyBridge-download/raw/main/KeyBridge-2.0.1.zip)
 
 macOS 13 이상인 맥과 갤럭시 휴대폰이 필요합니다.
 
